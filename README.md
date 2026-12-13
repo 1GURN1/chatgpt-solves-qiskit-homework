@@ -118,4 +118,4 @@ https://arxiv.org/abs/2608.19707
 
 ## Responsible use
 
-This repository is intended for research transparency, replication, and discussion of assessment design. Research artifacts should be used in accordance with course integrity rules, and any historical credentials, tokens, or identifying information should be excluded from public release.
+This repository is intended for research transparency, replication, and discussion of assessment design. 
